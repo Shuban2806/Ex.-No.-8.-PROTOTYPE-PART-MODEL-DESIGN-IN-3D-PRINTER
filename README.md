@@ -13,6 +13,7 @@
 
 ## PROCEDURE:
 <img width="2246" height="1334" alt="Screenshot 2026-12-12 162513-Picsart-AiImageEnhancer" src="https://github.com/user-attachments/assets/c527dab6-4b89-4740-964b-329067672fe0" />
+
 <img width="900" height="552" alt="Screenshot 2026-12-12 162917" src="https://github.com/user-attachments/assets/1852469f-3c29-4c88-b94e-ec6577f20ebf" />
 <img width="867" height="531" alt="Screenshot 2026-12-12 162448" src="https://github.com/user-attachments/assets/c9252d0e-4ab6-4cea-8d1a-5820a55db9e8" />
 <img width="1213" height="761" alt="Screenshot 2026-12-12 162358" src="https://github.com/user-attachments/assets/33218517-6663-4d9c-8e3c-3d610d7162b3" />
