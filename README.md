@@ -20,7 +20,8 @@
 <img width="1212" height="615" alt="Screenshot 2026-12-12 162243" src="https://github.com/user-attachments/assets/890d54a4-4140-4e87-ae99-17124abd3433" />
 <img width="1215" height="702" alt="Screenshot 2026-12-12 162221" src="https://github.com/user-attachments/assets/2cd8b111-3b29-4ccb-810a-ded0af822438" />
 ## Output:
-<img width="3060" height="1674" alt="Screenshot 2026-12-12 162048-Picsart-AiImageEnhancer" src="https://github.com/user-attachments/assets/f871e898-6ddc-4783-8663-7154cd4a71cd" />
+<img width="1197" height="627" alt="Screenshot 2026-12-15 200025" src="https://github.com/user-attachments/assets/0a6fbd37-9692-4999-b41c-14e506526b47" />
+<img width="937" height="483" alt="Screenshot 2026-12-15 200155" src="https://github.com/user-attachments/assets/966d7905-c1db-4e79-9c83-dc4b4ef19278" />
 
 
 
